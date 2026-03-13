@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<title>Contact | Joel Thekkekkara</title>
+<link rel="stylesheet" href="contact.css">
+</head>
+
+<body>
+
+<header>
+
+<h1>Joel Thekkekkara</h1>
+
+<nav>
+<a href="home.html">Home</a>
+<a href="about.html">About</a>
+<a href="skill.html">Skills</a>
+<a href="project.html">Projects</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+</header>
+<style>
+
+    *{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Segoe UI;
+}
+
+/* Background */
+
+body{
+background-image:url("tele.webp");
+background-size:cover;
+background-position:center;
+background-attachment:fixed;
+}
+
+/* Header */
+
+header{
+text-align:center;
+padding:20px 20px;
+background:rgba(0,0,0,0.7);
+color:white;
+}
+
+/* Navbar */
+
+nav{
+margin-top:15px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin:0 18px;
+font-size:18px;
+}
+
+nav a:hover{
+color:#00e0ff;
+}
+
+/* Contact Section */
+
+.contact-container{
+width:40%;
+margin:80px auto;
+padding:40px;
+background:rgba(255,255,255,0.7);
+border-radius:12px;
+box-shadow:0 10px 25px rgba(0,0,0,0.4);
+text-align:center;
+}
+
+.contact-container h2{
+margin-bottom:20px;
+}
+
+/* Form */
+
+form{
+display:flex;
+flex-direction:column;
+}
+
+input, textarea{
+margin:10px 0;
+padding:12px;
+border:none;
+border-radius:6px;
+font-size:16px;
+}
+
+button{
+margin-top:10px;
+padding:12px;
+background:#00bcd4;
+color:white;
+border:none;
+border-radius:6px;
+font-size:16px;
+cursor:pointer;
+transition:0.3s;
+}
+
+button:hover{
+background:#0097a7;
+}
+
+/* Footer */
+
+footer{
+text-align:center;
+padding:20px;
+background:rgba(0,0,0,0.8);
+color:white;
+margin-top:40px;
+}
+</style>
+
+<section class="contact-container">
+
+<h2>Contact Me</h2>
+
+<form>
+
+<input type="text" placeholder="Your Name" required>
+
+<input type="email" placeholder="Your Email" required>
+
+<textarea rows="5" placeholder="Your Message"></textarea>
+
+<button type="submit">Send Message</button>
+
+</form>
+
+</section>
+
+<footer>
+<p>© 2026 Joel Thekkekkara</p>
+</footer>
+
+</body>
+</html>

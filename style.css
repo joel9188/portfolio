@@ -1,0 +1,76 @@
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+/* Background Image */
+
+body{
+background-image:url("profile.jpeg");
+}
+
+/* Header */
+
+header{
+text-align:center;
+padding:80px 20px;
+color:white;
+background:rgba(0,0,0,0.5);
+}
+
+/* Navigation */
+
+nav{
+margin-top:20px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin:0 15px;
+font-size:18px;
+}
+
+nav a:hover{
+color:#00e0ff;
+}
+
+/* Sections */
+
+section{
+width:80%;
+margin:40px auto;
+padding:40px;
+background:rgba(255,255,255,0.85);
+border-radius:10px;
+box-shadow:0 5px 20px rgba(0,0,0,0.3);
+}
+
+/* Headings */
+
+h2{
+margin-bottom:20px;
+}
+
+/* List */
+
+ul{
+list-style:none;
+}
+
+ul li{
+padding:5px 0;
+}
+
+/* Footer */
+
+footer{
+text-align:center;
+padding:20px;
+background:rgba(0,0,0,0.7);
+color:white;
+margin-top:40px;
+}
